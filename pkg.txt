@@ -1,0 +1,16 @@
+sudo pacman -S hyprland waybar rofi-wayland kitty thunar thunar-archive-plugin file-roller starship \
+jq curl git base-devel polkit-kde-agent ttf-jetbrains-mono-nerd \
+pipewire wireplumber pavucontrol brightnessctl playerctl \
+grim slurp wl-clipboard swaync hypridle hyprlock \
+network-manager-applet gvfs tumbler ffmpegthumbnailer tlp
+
+
+
+yay -S swww matugen-bin brave-bin hyprpolkitagent
+
+
+
+hyprpm update && hyprpm add https://github.com/hyprwm/hyprland-plugins && hyprpm enable hyprexpo && hyprpm reload
+
+
+matugen image ~/path/to/your/wallpaper.jpg
