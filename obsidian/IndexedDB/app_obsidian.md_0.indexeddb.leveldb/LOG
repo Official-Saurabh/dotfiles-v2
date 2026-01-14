@@ -1,0 +1,6 @@
+2026/01/10-20:45:12.896 c5bd Reusing MANIFEST /home/saurabh/.config/obsidian/IndexedDB/app_obsidian.md_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/10-20:45:12.897 c5bd Recovering log #3
+2026/01/10-20:45:12.957 c5bd Reusing old log /home/saurabh/.config/obsidian/IndexedDB/app_obsidian.md_0.indexeddb.leveldb/000003.log 
+2026/01/10-20:46:37.143 c5be Level-0 table #5: started
+2026/01/10-20:46:37.162 c5be Level-0 table #5: 1531914 bytes OK
+2026/01/10-20:46:37.167 c5be Delete type=0 #3
